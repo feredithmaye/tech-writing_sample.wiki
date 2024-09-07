@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text. 
@@ -8,8 +12,18 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![An image of a penguin](https://github.com/feredithmaye/tech-writing_sample/blob/main/penguin.jpeg)
+
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to!
 
 Welcome to the tech-writing_sample wiki!
+
+[feredithmaye@gmail.com](mailto:feredithmaye@gmail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=woCIpMyyjxw">
+         <img src="https://img.youtube.com/vi/woCIpMyyjxw/0.jpg" style="width:100%;">
+      </a>
+</div>
